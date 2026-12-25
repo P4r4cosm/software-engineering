@@ -18,7 +18,7 @@
         <div class="sidebar-subtitle">
             Система управления продажами пищевых продуктов
         </div>
-        <!-- Переключатель темы (Светлая / Тёмная) -->
+        <!-- Переключатель темы (Светлая / Тёмная) и панель комментариев -->
         <div class="theme-switch-wrapper">
             <button id="theme-toggle" class="theme-toggle-btn" type="button" title="Переключить тему оформления">
                 <svg class="theme-icon theme-icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
@@ -29,6 +29,13 @@
                     <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
                 </svg>
                 <span id="theme-toggle-text">Тёмная тема</span>
+            </button>
+            <button id="comments-drawer-toggle" class="theme-toggle-btn comments-toggle-btn" type="button" title="Открыть панель комментариев (выделите текст и нажмите ПКМ, чтобы добавить новый)">
+                <svg class="theme-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path>
+                </svg>
+                <span>Комментарии</span>
+                <span id="comments-open-badge" class="comments-count-badge" hidden>0</span>
             </button>
         </div>
         <nav>
