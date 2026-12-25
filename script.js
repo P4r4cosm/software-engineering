@@ -5,10 +5,8 @@
 // ==========================================================================
 
 const COMMENTS_CONFIG = {
-    // Вставьте сюда URL веб-приложения Google Apps Script после деплоя apps-script/Code.gs:
-    // Пример: 'https://script.google.com/macros/s/AKfycb.../exec'
-    // Пока строка пуста — комментарии сохраняются локально в localStorage браузера.
-    apiUrl: '',
+    // URL веб-приложения Google Apps Script (apps-script/Code.gs)
+    apiUrl: 'https://script.google.com/macros/s/AKfycbwZId8wlN5RJnBn_3JRtjlOoOOqoHOUJfbIdaLzVCUcy2vuo9javIcLAOYIoSk55CZvoA/exec',
     storageKey: 'supp-doc-comments-v1',
     authorKey: 'supp-doc-comment-author'
 };
