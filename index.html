@@ -1134,6 +1134,18 @@ Epic: Управление продажами и складским учетом
                 Нумерация релизов, веток и тегов выполняется строго по единой четырёхразрядной схеме, регламентированной в <strong>подразделе 5.5</strong>:
                 <code>&lt;ИмяВетки&gt;_&lt;Arch&gt;.&lt;Module&gt;.&lt;PBI&gt;.&lt;BuildNumber&gt;</code>.
             </p>
+            
+            <p>
+                Имена постоянных веток, участвующих в формировании версии
+                (<code>Release</code>, <code>release-candidate</code>, <code>Development</code>),
+                фиксированы согласно <a href="#p-5-1">п. 5.1</a> и в строке версии не изменяются.
+                Правила именования временных веток
+                <code>feature/*</code>, <code>bugfix/*</code>, <code>hotfix/*</code> —
+                по <a href="#p-5-3">п. 5.3</a>; временные ветки в строку версии не включаются,
+                их вклад учитывается при слиянии в родительскую ветку
+                (<a href="#p-5-5">п. 5.5</a>).
+            </p>
+
             <ul>
                 <li><strong>Пример промышленного выпуска (Git-тег и сборка CI):</strong> <code>Release_1.4.12.1450</code> (где <code>1</code> — архитектурная версия <code>Architectural</code>, <code>4</code> — число модулей <code>Module</code>, <code>12</code> — счётчик завершённых PBI/фиксов, <code>1450</code> — номер сборки Azure Pipelines с привязкой к Git <code>Commit SHA</code>).</li>
                 <li><strong>Пример Docker-тега (без пробелов, в нижнем регистре):</strong> <code>registry.company.local/fsms-pos:release-1.4.12.1450</code>.</li>
